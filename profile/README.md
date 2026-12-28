@@ -1,5 +1,5 @@
 
-<img align="center"><img alt="UXsim Logo" src="https://raw.githubusercontent.com/UXsim-dev/artworks/abde6cc08a678c7c8ef1fcd250a771619c45c74e/uxsim/svg/uxsim-hero-white.svg"></img>
+<img align="center"><img alt="UXsim Logo" src="https://github.com/UXsim-dev/artworks/blob/main/uxsim/svg/uxsim-hero-white.svg"></img>
 
 ## UXsim-dev
 
