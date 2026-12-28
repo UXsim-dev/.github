@@ -3,15 +3,19 @@
 
 ## UXsim-dev
 
-This is an organization for UXsim and related simulators and codes.
+*UXsim* is a traffic simulator for Python programming language.
+It is designed to be theoretically correct, simple, efficient, and code-only.
 
-Currently, most of the repositories is owned by Toru Seo personally (https://github.com/toruseo), but we aim to gradually transfer the repositories to this organization.
 
-The UXsim family - Main simulators:
+Main simulators:
 
-- [UXsim: Fast network traffic flow simulator for Python](https://github.com/toruseo/UXsim)
-- [UNsim: Python/JAX traffic simulator with AutoDiff](https://github.com/toruseo/UNsim)
+- [**UXsim**: Fast network traffic flow simulator for Python](https://github.com/toruseo/UXsim)
+- [**UNsim**: Python/JAX traffic simulator with AutoDiff](https://github.com/toruseo/UNsim)
 
 Side projects:
 
-- [UNsim-MFD: Hybrid differentiable traffic simulator with LTM and MFD-based bathtub model](https://github.com/UXsim-dev/UNsim-MFD)
+- [**UNsim-MFD**: Hybrid differentiable traffic simulator with LTM and MFD-based bathtub model](https://github.com/UXsim-dev/UNsim-MFD)
+
+The main developer: [Toru Seo](https://toruseo.jp) ([Institute of Science Tokyo](https://toruseo.jp/lab/en)).
+This organization *UXsim-dev* is for UXsim and related simulators and codes.
+Currently, most of the repositories is owned by Toru Seo personally ([toruseo](https://github.com/toruseo)), but we aim to gradually transfer the repositories to this organization.
